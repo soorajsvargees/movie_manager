@@ -1,0 +1,78 @@
+2026-02-21 12:19:04.502 [info] [main] Log level: Info
+2026-02-21 12:19:04.502 [info] [main] Validating found git in: "C:\Program Files\Git\cmd\git.exe"
+2026-02-21 12:19:04.660 [info] [main] Using git "2.51.0.windows.1" from "C:\Program Files\Git\cmd\git.exe"
+2026-02-21 12:19:04.660 [info] [Model][doInitialScan] Initial repository scan started
+2026-02-21 12:19:10.311 [info] > git rev-parse --show-toplevel [5574ms]
+2026-02-21 12:19:13.007 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [759ms]
+2026-02-21 12:19:13.118 [info] [Model][openRepository] Opened repository (path): c:\Users\SOORAJ\OneDrive\ドキュメント\GitHub\movie_manager
+2026-02-21 12:19:13.118 [info] [Model][openRepository] Opened repository (real path): c:\Users\SOORAJ\OneDrive\ドキュメント\GitHub\movie_manager
+2026-02-21 12:19:13.120 [info] [Model][openRepository] Opened repository (kind): repository
+2026-02-21 12:19:13.130 [info] [Model][doInitialScan] Initial repository scan completed - repositories (1), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2026-02-21 12:19:13.613 [info] > git config --get commit.template [437ms]
+2026-02-21 12:19:13.795 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [476ms]
+2026-02-21 12:19:13.796 [warning] [Git][getBranch] No such branch: main
+2026-02-21 12:19:14.386 [info] > git status -z -uall [572ms]
+2026-02-21 12:19:14.403 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [565ms]
+2026-02-21 12:19:15.136 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [697ms]
+2026-02-21 12:19:15.136 [warning] [Git][getBranch] No such branch: main
+2026-02-21 12:19:15.137 [error] [GitHistoryProvider][resolveHEADMergeBase] Failed to resolve merge base for main: Error: No such branch: main.
+2026-02-21 12:19:15.148 [info] > git config --get commit.template [663ms]
+2026-02-21 12:19:15.148 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [624ms]
+2026-02-21 12:19:15.149 [warning] [Git][getBranch] No such branch: main
+2026-02-21 12:19:15.766 [info] > git status -z -uall [600ms]
+2026-02-21 12:19:15.768 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [582ms]
+2026-02-21 12:19:16.217 [info] > git config --get commit.template [370ms]
+2026-02-21 12:19:16.275 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [278ms]
+2026-02-21 12:19:16.275 [warning] [Git][getBranch] No such branch: main
+2026-02-21 12:19:17.025 [info] > git status -z -uall [733ms]
+2026-02-21 12:19:17.035 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [730ms]
+2026-02-21 12:20:06.861 [info] > git log --format=%H%n%aN%n%aE%n%at%n%ct%n%P%n%D%n%B -z --shortstat --diff-merges=first-parent -n50 --skip=0 --topo-order --decorate=full --stdin [206ms]
+2026-02-21 12:20:06.861 [info] fatal: bad revision 'refs/heads/main'
+2026-02-21 12:20:06.863 [error] [GitHistoryProvider][provideHistoryItems] Failed to get history items with options '{"historyItemRefs":["refs/heads/main"],"limit":50,"skip":0}': Failed to execute git {
+  "exitCode": 128,
+  "gitCommand": "log",
+  "stdout": "",
+  "stderr": "fatal: bad revision 'refs/heads/main'\n"
+}
+2026-02-21 12:20:09.688 [info] > git push -u origin main [447ms]
+2026-02-21 12:20:09.689 [info] error: src refspec main does not match any
+error: failed to push some refs to 'https://github.com/soorajsvargees/movie_manager.git'
+2026-02-21 12:20:09.794 [info] > git config --get commit.template [96ms]
+2026-02-21 12:20:09.804 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [96ms]
+2026-02-21 12:20:09.804 [warning] [Git][getBranch] No such branch: main
+2026-02-21 12:20:09.920 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [101ms]
+2026-02-21 12:20:09.933 [info] > git status -z -uall [121ms]
+2026-02-21 12:20:17.478 [info] > git push -u origin main [185ms]
+2026-02-21 12:20:17.478 [info] error: src refspec main does not match any
+error: failed to push some refs to 'https://github.com/soorajsvargees/movie_manager.git'
+2026-02-21 12:20:17.595 [info] > git config --get commit.template [107ms]
+2026-02-21 12:20:17.605 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [110ms]
+2026-02-21 12:20:17.607 [warning] [Git][getBranch] No such branch: main
+2026-02-21 12:20:17.749 [info] > git status -z -uall [132ms]
+2026-02-21 12:20:17.756 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [132ms]
+2026-02-21 12:20:27.303 [info] > git push -u origin main [178ms]
+2026-02-21 12:20:27.303 [info] error: src refspec main does not match any
+error: failed to push some refs to 'https://github.com/soorajsvargees/movie_manager.git'
+2026-02-21 12:20:27.413 [info] > git config --get commit.template [99ms]
+2026-02-21 12:20:27.424 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [98ms]
+2026-02-21 12:20:27.424 [warning] [Git][getBranch] No such branch: main
+2026-02-21 12:20:27.565 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [125ms]
+2026-02-21 12:20:27.570 [info] > git status -z -uall [136ms]
+2026-02-21 12:29:39.117 [info] > git config --get commit.template [96ms]
+2026-02-21 12:29:39.117 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [108ms]
+2026-02-21 12:29:39.118 [warning] [Git][getBranch] No such branch: main
+2026-02-21 12:29:39.212 [info] > git status -z -uall [87ms]
+2026-02-21 12:29:39.219 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [87ms]
+2026-02-21 12:29:42.353 [info] > git push -u origin main [179ms]
+2026-02-21 12:29:42.353 [info] error: src refspec main does not match any
+error: failed to push some refs to 'https://github.com/soorajsvargees/movie_manager.git'
+2026-02-21 12:29:42.438 [info] > git config --get commit.template [77ms]
+2026-02-21 12:29:42.450 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [82ms]
+2026-02-21 12:29:42.451 [warning] [Git][getBranch] No such branch: main
+2026-02-21 12:29:42.551 [info] > git status -z -uall [94ms]
+2026-02-21 12:29:42.557 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [92ms]
+2026-02-21 12:29:45.590 [info] > git config --get commit.template [97ms]
+2026-02-21 12:29:45.596 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) --ignore-case refs/heads/main refs/remotes/main [93ms]
+2026-02-21 12:29:45.596 [warning] [Git][getBranch] No such branch: main
+2026-02-21 12:29:45.694 [info] > git status -z -uall [92ms]
+2026-02-21 12:29:45.700 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [90ms]
